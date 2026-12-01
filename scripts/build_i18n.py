@@ -590,7 +590,8 @@ def build(item_dir: Path) -> None:
             header += f"## {titles_meta[lang]}\n\n"
         if desc.get(lang):
             header += f"> {desc[lang]}\n\n"
-        header += f"原文 / Source: /{base.as_posix()}/\n\n---\n\n"
+        source_label = meta.get(f"source_label_{lang}", "原文 / Source")
+        header += f"{source_label}: /{base.as_posix()}/\n\n---\n\n"
         md_target = item_dir / md_targets[lang]
         md_target.write_text(header + body, encoding="utf-8")
         print(f"built {md_target}")
