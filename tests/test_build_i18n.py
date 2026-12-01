@@ -118,6 +118,16 @@ class BuildEndToEndTest(unittest.TestCase):
         self.assertIn('lang="zh-CN"', zh)
         self.assertIn('lang="en"', en)
 
+    def test_markdown_source_label_is_opt_in_per_language(self):
+        d = self._make_item()
+        meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
+        meta["source_label_en"] = "Source"
+        (d / "meta.json").write_text(json.dumps(meta), encoding="utf-8")
+        build_i18n.build(d)
+        self.assertIn("Source: /", (d / "report-en.md").read_text(encoding="utf-8"))
+        self.assertNotIn("原文 / Source", (d / "report-en.md").read_text(encoding="utf-8"))
+        self.assertIn("原文 / Source: /", (d / "report.md").read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()

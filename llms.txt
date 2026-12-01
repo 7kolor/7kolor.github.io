@@ -33,6 +33,8 @@ URL 约定：`{kind}` 目前有 `weekly`（周报），未来扩展 analysis / i
 
 <!-- AUTO:llms-reports:begin -->
 ### 📡 每周情报 / 📡 Weekly Intelligence
+- [2026-W47 本周商业信号：做什么、改什么、停什么](https://7kolor.github.io/weekly/2026-W47/) — 给独立开发者的商业情报：迁移与维护的付费验证、产品可替代性检查、获客回本、成功案例、翻车样本与本周新品。
+  - [md](https://7kolor.github.io/weekly/2026-W47/report.md) · [md-en](https://7kolor.github.io/weekly/2026-W47/report-en.md) · [zh](https://7kolor.github.io/weekly/2026-W47/report-zh.html) · [en](https://7kolor.github.io/weekly/2026-W47/report-en.html)
 - [2026-W46 三条商业情报：谁在付钱、定价权在谁手里、流量换成了什么](https://7kolor.github.io/weekly/2026-W46/) — 本周最具体的付费信号来自噪音取证，出现捐赠与复刻意愿；定价权的雷点是什么会被收回；部分搜索流量明显下滑，AI 引用是新增渠道——本周商业情报。
   - [md](https://7kolor.github.io/weekly/2026-W46/report.md) · [md-en](https://7kolor.github.io/weekly/2026-W46/report-en.md) · [zh](https://7kolor.github.io/weekly/2026-W46/report-zh.html) · [en](https://7kolor.github.io/weekly/2026-W46/report-en.html)
 - [2026-W45 三笔到期的账单：AI 的、信任的、和别人替你保管的](https://7kolor.github.io/weekly/2026-W45/) — AI 工具开始按小时收你的焦虑费，社区里真人快被 AI 内容淹没，而你押在「终身授权」和单一供应商上的家底，随时可以被别人动——本周商业情报。

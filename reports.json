@@ -8,8 +8,25 @@
     "insights",
     "cases"
   ],
-  "count": 13,
+  "count": 14,
   "reports": [
+    {
+      "id": "2026-W47",
+      "kind": "weekly",
+      "title_zh": "本周商业信号：做什么、改什么、停什么",
+      "title_en": "This Week’s Commercial Signals: What to Build, Improve and Stop",
+      "desc_zh": "给独立开发者的商业情报：迁移与维护的付费验证、产品可替代性检查、获客回本、成功案例、翻车样本与本周新品。",
+      "desc_en": "Business intelligence for indie developers: paid validation for migration and maintenance, product replaceability, acquisition payback, success cases, failure samples and this week’s launches.",
+      "date": "2026-11-28",
+      "url": "https://7kolor.github.io/weekly/2026-W47/",
+      "links": {
+        "page": "https://7kolor.github.io/weekly/2026-W47/",
+        "zh": "https://7kolor.github.io/weekly/2026-W47/report-zh.html",
+        "en": "https://7kolor.github.io/weekly/2026-W47/report-en.html",
+        "markdown": "https://7kolor.github.io/weekly/2026-W47/report.md",
+        "markdown_en": "https://7kolor.github.io/weekly/2026-W47/report-en.md"
+      }
+    },
     {
       "id": "2026-W46",
       "kind": "weekly",
