@@ -73,16 +73,16 @@ class SitemapTest(unittest.TestCase):
 
     def test_new_issue_of_registered_kind_appears(self):
         items = build_site.load_items()
-        fresh = make_meta(id="2026-W50", url="/weekly/2026-W50/",
+        fresh = make_meta(id="2026-W99", url="/weekly/2026-W99/",
                           date="2026-12-19")
         items["weekly"].insert(0, fresh)
         locs = sitemap_locs(items)
-        self.assertIn(build_site.SITE + "/weekly/2026-W50/", locs)
-        self.assertEqual(locs[build_site.SITE + "/weekly/2026-W50/"]
+        self.assertIn(build_site.SITE + "/weekly/2026-W99/", locs)
+        self.assertEqual(locs[build_site.SITE + "/weekly/2026-W99/"]
                          .find("sm:lastmod", NS).text, "2026-12-19")
         body = build_site.build_llms_reports(items)
-        self.assertIn("2026-W50 测试标题", body)
-        self.assertIn("https://7kolor.github.io/weekly/2026-W50/", body)
+        self.assertIn("2026-W99 测试标题", body)
+        self.assertIn("https://7kolor.github.io/weekly/2026-W99/", body)
 
     def test_committed_sitemap_matches_build(self):
         committed = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
