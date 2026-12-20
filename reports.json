@@ -8,8 +8,25 @@
     "insights",
     "cases"
   ],
-  "count": 15,
+  "count": 16,
   "reports": [
+    {
+      "id": "2026-W51",
+      "kind": "weekly",
+      "title_zh": "本周商业信号：涨价、拒付与 AI 渠道的三段证据",
+      "title_en": "This Week’s Commercial Signals: Price Rises, Chargebacks and the AI-Channel Proof Chain",
+      "desc_zh": "给独立开发者的商业情报：涨价流程与报价公式、拒付率与平台裁判权、AI 渠道三段自检，以及本周新品。",
+      "desc_en": "Business intelligence for indie developers: pricing process and quoting formulas, chargeback eligibility and platform referees, a three-stage AI-channel check, and this week’s launches.",
+      "date": "2026-12-19",
+      "url": "https://7kolor.github.io/weekly/2026-W51/",
+      "links": {
+        "page": "https://7kolor.github.io/weekly/2026-W51/",
+        "zh": "https://7kolor.github.io/weekly/2026-W51/report-zh.html",
+        "en": "https://7kolor.github.io/weekly/2026-W51/report-en.html",
+        "markdown": "https://7kolor.github.io/weekly/2026-W51/report.md",
+        "markdown_en": "https://7kolor.github.io/weekly/2026-W51/report-en.md"
+      }
+    },
     {
       "id": "2026-W50",
       "kind": "weekly",
